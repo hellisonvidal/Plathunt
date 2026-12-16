@@ -1,6 +1,6 @@
 # Termos de Serviço do Plathunt
 
-**Última atualização:** 16 de dezembro de 2026
+**Última atualização:** 14 de novembro de 2026
 
 Estes Termos de Serviço ("Termos") regem o uso do aplicativo **Plathunt** ("app"), um gerenciador de troféus da PlayStation. Ao instalar ou usar o app, você concorda com estes Termos. Se não concordar, não use o app.
 
